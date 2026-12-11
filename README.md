@@ -4,6 +4,12 @@ Fix production errors with an AI agent, straight from GitHub Actions. When [Erri
 
 The agent runs on your own Anthropic account. Errilo charges nothing for the MCP server or for this action, on every plan.
 
+<p align="center">
+  <a href="https://www.errilo.com/en/auto-fix/?utm_source=github&amp;utm_medium=marketplace&amp;utm_campaign=autofix"><img src="https://raw.githubusercontent.com/geterrilo/autofix/main/docs/autofix-video.jpg" width="360" alt="Errilo Auto-fix video: Claude Code reads the issue through MCP, writes a failing test and fixes src/cart.js in GitHub Actions"></a>
+  <br>
+  <a href="https://www.errilo.com/en/auto-fix/?utm_source=github&amp;utm_medium=marketplace&amp;utm_campaign=autofix">▶ Watch the 43-second video</a>
+</p>
+
 ## How it works
 
 One action, four steps, used in three jobs of your workflow so that the agent never holds a token that can write to your repository:
